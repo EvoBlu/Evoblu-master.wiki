@@ -6,3 +6,4 @@ Please follow instructions in the Zip file
 
 # ROADMAP
 [OUR VISION](https://github.com/EvoBlu/Evoblu-master/blob/master/roadmap.png)
+![](https://github.com/EvoBlu/Evoblu-master/blob/master/roadmap.png)
