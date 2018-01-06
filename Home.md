@@ -1,7 +1,6 @@
-# * Welcome to the Evoblu-master wiki!
-# ***
 
 ![](https://github.com/EvoBlu/Evoblu-master/blob/master/src/qt/res/images/splash3.png)
+# **Welcome to the Evoblu-master wiki!**
 
 # Download Our Wallet! 
 Please follow instructions in the Zip file
