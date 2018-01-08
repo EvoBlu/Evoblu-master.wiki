@@ -3,7 +3,7 @@
 # **Welcome to the Evoblu-master wiki!**
 
 # Download Our Wallet! 
-#[Wallet](https://github.com/EvoBlu/Evoblu-master/raw/master/releaseme.zip)
+# [CLICK HERE](https://github.com/EvoBlu/Evoblu-master/raw/master/releaseme.zip)
 
 # ROADMAP
 ![](https://github.com/EvoBlu/Evoblu-master/blob/master/roadmap.png)
